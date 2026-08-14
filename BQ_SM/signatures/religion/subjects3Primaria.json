@@ -1,0 +1,82 @@
+{
+    "config": {
+        "proyecto": "Matices",
+        "area": "Religión 3º Primaria",
+        "etapa": "Primaria",
+        "ciclo": "Primaria / Segundo ciclo",
+        "curso": "3º Primaria"
+    },    
+    
+    "subjects": {
+        "Aragon": {
+            "comunidad": "Aragon",        
+            "nombre": "Religión 3º Primaria Matices Aragón",
+            "codigo": "228064ARA"
+        },
+        "Asturias": {
+            "comunidad": "Asturias",        
+            "nombre": "Religión 3º Primaria Matices Asturias",
+            "codigo": "228064AST"
+        },
+        "Canarias": {
+            "comunidad": "Canarias",
+            "nombre": "Religión 3º Primaria Matices Canarias",
+            "codigo": "228064CAN"
+        },    
+        "Cantabria": {
+            "comunidad": "Cantabria",
+            "nombre": "Religión 3º Primaria Matices Cantabria",
+            "codigo": "228064CAB"
+        },
+        "Castilla-La Mancha": {
+            "comunidad": "Castilla-La Mancha",
+            "nombre": "Religión 3º Primaria Matices Castilla-La Mancha",
+            "codigo": "228064CLM"
+        },
+        "Castilla y Leon": {
+            "comunidad": "Castilla y Leon",
+            "nombre": "Religión 3º Primaria Matices Castilla y Leon",
+            "codigo": "228064CYL"
+        },
+        "Comunidad Valenciana": {
+            "comunidad": "Comunidad Valenciana",
+            "nombre": "Religión 3º Primaria Matices Comunidad Valenciana",
+            "codigo": "228064VAL"
+        },
+        "Comunidad de Madrid": {
+            "comunidad": "Comunidad de Madrid",
+            "nombre": "Religión 3º Primaria Matices Comunidad de Madrid",
+            "codigo": "228064MAD"
+        },
+        "Extremadura": {
+            "comunidad": "Extremadura",
+            "nombre": "Religión 3º Primaria Matices Extremadura",
+            "codigo": "228064EXT"
+        }, 
+        "Galicia": {
+            "comunidad": "Galicia",
+            "nombre": "Religión 3º Primaria Matices Galicia",
+            "codigo": "228064GAL"
+        },
+        "Region de Murcia": {
+            "comunidad": "Region de Murcia",
+            "nombre": "Religión 3º Primaria Matices Region de Murcia",
+            "codigo": "228064MUR"
+        },
+        "Navarra": {
+            "comunidad": "Navarra",
+            "nombre": "Religión 3º Primaria Matices Navarra",
+            "codigo": "228064NAV"
+        },
+        "Pais Vasco": {
+            "comunidad": "Pais Vasco",
+            "nombre": "Religión 3º Primaria Matices Pais Vasco",
+            "codigo": "228064PVA"
+        },  
+        "La Rioja": {
+            "comunidad": "La Rioja",
+            "nombre": "Religión 3º Primaria Matices La Rioja",
+            "codigo": "228064LRI"
+        } 
+    }                                                         
+}

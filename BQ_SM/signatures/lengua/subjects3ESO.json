@@ -1,0 +1,82 @@
+{
+    "config": {
+        "proyecto": "Matices",
+        "area": "Lengua y Literatura Castellana",
+        "etapa": "ESO",
+        "ciclo": "ESO / Primero a tercer curso",
+        "curso": "3º ESO"
+    },    
+    
+    "subjects": {
+        "Aragon": {
+            "comunidad": "Aragon",        
+            "nombre": "Lengua y Literatura 3º ESO Matices Aragón",
+            "codigo": "227997ARA"
+        },
+        "Asturias": {
+            "comunidad": "Asturias",        
+            "nombre": "Lengua y Literatura 3º ESO Matices Asturias",
+            "codigo": "227997AST"
+        },
+        "Canarias": {
+            "comunidad": "Canarias",
+            "nombre": "Lengua y Literatura 3º ESO Matices Canarias",
+            "codigo": "227997CAN"
+        },    
+        "Cantabria": {
+            "comunidad": "Cantabria",
+            "nombre": "Lengua y Literatura 3º ESO Matices Cantabria",
+            "codigo": "227997CAB"
+        },
+        "Castilla-La Mancha": {
+            "comunidad": "Castilla-La Mancha",
+            "nombre": "Lengua y Literatura 3º ESO Matices Castilla-La Mancha",
+            "codigo": "227997CLM"
+        },
+        "Castilla y Leon": {
+            "comunidad": "Castilla y Leon",
+            "nombre": "Lengua y Literatura 3º ESO Matices Castilla y Leon",
+            "codigo": "227997CYL"
+        },
+        "Comunidad Valenciana": {
+            "comunidad": "Comunidad Valenciana",
+            "nombre": "Lengua y Literatura 3º ESO Matices Comunidad Valenciana",
+            "codigo": "227997VAL"
+        },
+        "Comunidad de Madrid": {
+            "comunidad": "Comunidad de Madrid",
+            "nombre": "Lengua y Literatura 3º ESO Matices Comunidad de Madrid",
+            "codigo": "227997MAD"
+        },
+        "Extremadura": {
+            "comunidad": "Extremadura",
+            "nombre": "Lengua y Literatura 3º ESO Matices Extremadura",
+            "codigo": "227997EXT"
+        }, 
+        "Galicia": {
+            "comunidad": "Galicia",
+            "nombre": "Lengua y Literatura 3º ESO Matices Galicia",
+            "codigo": "227997GAL"
+        },
+        "Region de Murcia": {
+            "comunidad": "Region de Murcia",
+            "nombre": "Lengua y Literatura 3º ESO Matices Region de Murcia",
+            "codigo": "227997MUR"
+        },
+        "Navarra": {
+            "comunidad": "Navarra",
+            "nombre": "Lengua y Literatura 3º ESO Matices Navarra",
+            "codigo": "227997NAV"
+        },
+        "Pais Vasco": {
+            "comunidad": "Pais Vasco",
+            "nombre": "Lengua y Literatura 3º ESO Matices Pais Vasco",
+            "codigo": "227997PVA"
+        },  
+        "La Rioja": {
+            "comunidad": "La Rioja",
+            "nombre": "Lengua y Literatura 3º ESO Matices La Rioja",
+            "codigo": "227997LRI"
+        } 
+    }                                                         
+}

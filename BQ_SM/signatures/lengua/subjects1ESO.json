@@ -1,0 +1,82 @@
+{
+    "config": {
+        "proyecto": "Matices",
+        "area": "Lengua y Literatura Castellana",
+        "etapa": "ESO",
+        "ciclo": "ESO / Primero a tercer curso",
+        "curso": "1º ESO"
+    },    
+    
+    "subjects": {
+        "Aragon": {
+            "comunidad": "Aragon",        
+            "nombre": "Lengua y Literatura 1º ESO Matices Aragón",
+            "codigo": "227994ARA"
+        },
+        "Asturias": {
+            "comunidad": "Asturias",        
+            "nombre": "Lengua y Literatura 1º ESO Matices Asturias",
+            "codigo": "227994AST"
+        },
+        "Canarias": {
+            "comunidad": "Canarias",
+            "nombre": "Lengua y Literatura 1º ESO Matices Canarias",
+            "codigo": "227994CAN"
+        },    
+        "Cantabria": {
+            "comunidad": "Cantabria",
+            "nombre": "Lengua y Literatura 1º ESO Matices Cantabria",
+            "codigo": "227994CAB"
+        },
+        "Castilla-La Mancha": {
+            "comunidad": "Castilla-La Mancha",
+            "nombre": "Lengua y Literatura 1º ESO Matices Castilla-La Mancha",
+            "codigo": "227994CLM"
+        },
+        "Castilla y Leon": {
+            "comunidad": "Castilla y Leon",
+            "nombre": "Lengua y Literatura 1º ESO Matices Castilla y Leon",
+            "codigo": "227994CYL"
+        },
+        "Comunidad Valenciana": {
+            "comunidad": "Comunidad Valenciana",
+            "nombre": "Lengua y Literatura 1º ESO Matices Comunidad Valenciana",
+            "codigo": "227994VAL"
+        },
+        "Comunidad de Madrid": {
+            "comunidad": "Comunidad de Madrid",
+            "nombre": "Lengua y Literatura 1º ESO Matices Comunidad de Madrid",
+            "codigo": "227994MAD"
+        },
+        "Extremadura": {
+            "comunidad": "Extremadura",
+            "nombre": "Lengua y Literatura 1º ESO Matices Extremadura",
+            "codigo": "227994EXT"
+        }, 
+        "Galicia": {
+            "comunidad": "Galicia",
+            "nombre": "Lengua y Literatura 1º ESO Matices Galicia",
+            "codigo": "227994GAL"
+        },
+        "Region de Murcia": {
+            "comunidad": "Region de Murcia",
+            "nombre": "Lengua y Literatura 1º ESO Matices Region de Murcia",
+            "codigo": "227994MUR"
+        },
+        "Navarra": {
+            "comunidad": "Navarra",
+            "nombre": "Lengua y Literatura 1º ESO Matices Navarra",
+            "codigo": "227994NAV"
+        },
+        "Pais Vasco": {
+            "comunidad": "Pais Vasco",
+            "nombre": "Lengua y Literatura 1º ESO Matices Pais Vasco",
+            "codigo": "227994PVA"
+        },  
+        "La Rioja": {
+            "comunidad": "La Rioja",
+            "nombre": "Lengua y Literatura 1º ESO Matices La Rioja",
+            "codigo": "227994LRI"
+        } 
+    }                                                         
+}

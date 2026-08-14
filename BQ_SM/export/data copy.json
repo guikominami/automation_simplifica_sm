@@ -1,0 +1,24 @@
+{
+    "config": {
+        "proyecto": "Matices",
+        "region": "General",
+        "curso": "3º ESO",
+        "origen": "Lengua y Literatura 3º ESO Matices General"
+    },    
+    
+    "map": [
+        "Lengua y Literatura Castellana 3 ESO Maestro-ARA",
+        "Lengua y Literatura Castellana 3 ESO Maestro-AST",
+        "Lengua y Literatura Castellana 3 ESO Maestro-CAB",
+        "Lengua y Literatura Castellana 3 ESO Maestro-CAN",
+        "Lengua y Literatura Castellana 3 ESO Maestro-CLM",
+        "Lengua y Literatura Castellana 3 ESO Maestro-CYL",
+        "Lengua y Literatura Castellana 3 ESO Maestro-EXT",
+        "Lengua y Literatura Castellana 3 ESO Maestro-GAL",
+        "Lengua y Literatura Castellana 3 ESO Maestro-LRI",
+        "Lengua y Literatura Castellana 3 ESO Maestro-MAD",
+        "Lengua y Literatura Castellana 3 ESO Maestro-MUR",
+        "Lengua y Literatura Castellana 3 ESO Maestro-NAV",                                               
+        "Lengua y Literatura Castellana 3 ESO Maestro-PVA"        
+    ]                                                      
+}

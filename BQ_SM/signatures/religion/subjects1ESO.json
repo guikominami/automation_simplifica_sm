@@ -1,0 +1,82 @@
+{
+    "config": {
+        "proyecto": "Matices",
+        "area": "Religión",
+        "etapa": "ESO",
+        "ciclo": "ESO / Primero a tercer curso",
+        "curso": "1º ESO"
+    },    
+    
+    "subjects": {
+        "Aragon": {
+            "comunidad": "Aragon",        
+            "nombre": "Religión 1º ESO Matices Aragón",
+            "codigo": "228066ARA"
+        },
+        "Asturias": {
+            "comunidad": "Asturias",        
+            "nombre": "Religión 1º ESO Matices Asturias",
+            "codigo": "228066AST"
+        },
+        "Canarias": {
+            "comunidad": "Canarias",
+            "nombre": "Religión 1º ESO Matices Canarias",
+            "codigo": "228066CAN"
+        },    
+        "Cantabria": {
+            "comunidad": "Cantabria",
+            "nombre": "Religión 1º ESO Matices Cantabria",
+            "codigo": "228066CAB"
+        },
+        "Castilla-La Mancha": {
+            "comunidad": "Castilla-La Mancha",
+            "nombre": "Religión 1º ESO Matices Castilla-La Mancha",
+            "codigo": "228066CLM"
+        },
+        "Castilla y Leon": {
+            "comunidad": "Castilla y Leon",
+            "nombre": "Religión 1º ESO Matices Castilla y Leon",
+            "codigo": "228066CYL"
+        },
+        "Comunidad Valenciana": {
+            "comunidad": "Comunidad Valenciana",
+            "nombre": "Religión 1º ESO Matices Comunidad Valenciana",
+            "codigo": "228066VAL"
+        },
+        "Comunidad de Madrid": {
+            "comunidad": "Comunidad de Madrid",
+            "nombre": "Religión 1º ESO Matices Comunidad de Madrid",
+            "codigo": "228066MAD"
+        },
+        "Extremadura": {
+            "comunidad": "Extremadura",
+            "nombre": "Religión 1º ESO Matices Extremadura",
+            "codigo": "228066EXT"
+        }, 
+        "Galicia": {
+            "comunidad": "Galicia",
+            "nombre": "Religión 1º ESO Matices Galicia",
+            "codigo": "228066GAL"
+        },
+        "Region de Murcia": {
+            "comunidad": "Region de Murcia",
+            "nombre": "Religión 1º ESO Matices Region de Murcia",
+            "codigo": "228066MUR"
+        },
+        "Navarra": {
+            "comunidad": "Navarra",
+            "nombre": "Religión 1º ESO Matices Navarra",
+            "codigo": "228066NAV"
+        },
+        "Pais Vasco": {
+            "comunidad": "Pais Vasco",
+            "nombre": "Religión 1º ESO Matices Pais Vasco",
+            "codigo": "228066PVA"
+        },  
+        "La Rioja": {
+            "comunidad": "La Rioja",
+            "nombre": "Religión 1º ESO Matices La Rioja",
+            "codigo": "228066LRI"
+        } 
+    }                                                         
+}

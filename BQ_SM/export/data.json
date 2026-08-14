@@ -1,0 +1,12 @@
+{
+    "config": {
+        "proyecto": "Matices",
+        "region": "General",
+        "curso": "3º ESO",
+        "origen": "Lengua y Literatura 3º ESO Matices General"
+    },    
+    
+    "maps": [
+        "Lengua y Literatura Castellana 3 ESO Maestro-AST"    
+    ]                                                      
+}

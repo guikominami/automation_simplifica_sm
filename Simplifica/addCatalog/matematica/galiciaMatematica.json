@@ -1,0 +1,92 @@
+{
+  "competencias_especificas": [
+    {
+      "descripcion": "OBX1. Interpretar, modelizar y resolver problemas de la vida cotidiana y propios de las matemáticas aplicando diferentes estrategias y formas de razonamiento para explorar distintas maneras de proceder y obtener posibles soluciones.",
+      "criterios_evaluacion": [
+        "CE1.1. Interpretar problemas matemáticos organizando y relacionando los datos dados y elaborando representaciones matemáticas que permitan encontrar estrategias para su resolución.",
+        "CE1.2. Resolver problemas matemáticos movilizando los conocimientos necesarios y aplicando las herramientas y las estrategias apropiadas.",
+        "CE3.1. Interpretar problemas matemáticos organizando y relacionando los datos dados y elaborando representaciones matemáticas que permitan encontrar estrategias para su resolución."
+      ]
+    },
+    {
+      "descripcion": "OBX2. Analizar las soluciones de un problema usando diferentes técnicas y herramientas y evaluando las respuestas obtenidas para verificar su validez e idoneidad desde un punto de vista matemático y su repercusión global.",
+      "criterios_evaluacion": [
+        "CE4.1. Comprobar la corrección matemática de las soluciones de un problema.",
+        "CE4.2. Comprobar la validez de las soluciones de un problema y elaborar respuestas coherentes en el contexto expuesto, evaluando su alcance y su repercusión desde diferentes perspectivas (de género, de sostenibilidad, de consumo responsable, etc.)."
+      ]
+    },
+    {
+      "descripcion": "OBX3. Formular y comprobar conjeturas sencillas o exponer problemas de forma autónoma, reconociendo el valor del razonamiento y la argumentación para generar nuevos conocimientos.",
+      "criterios_evaluacion": [
+        "CE1.3. Exponer variantes de un problema dado modificando alguno de sus datos o alguna de sus condiciones.",
+        "CE2.1. Investigar y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones.",
+        "CE4.3. Exponer variantes de un problema dado modificando alguno de sus datos o alguna de sus condiciones.",
+        "CE5.1. Investigar y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+      ]
+    },
+    {
+      "descripcion": "OBX4. Utilizar los principios del pensamiento computacional organizando datos, descomponiendo en partes, reconociendo patrones, interpretando, modificando y creando algoritmos para modelizar situaciones y resolver problemas de forma eficaz.",
+      "criterios_evaluacion": [
+        "CE2.2. Modelizar situaciones y resolver problemas de forma eficaz interpretando y modificando algoritmos.",
+        "CE3.2. Modelizar situaciones y resolver problemas de forma eficaz interpretando y modificando algoritmos.",
+        "CE4.4. Reconocer patrones, organizar datos y descomponer un problema en partes más simples facilitando su interpretación computacional.",
+        "CE4.5. Modelizar situaciones y resolver problemas de forma eficaz interpretando y modificando algoritmos.",
+        "CE5.2. Reconocer patrones, organizar datos y descomponer un problema en partes más simples facilitando su interpretación computacional.",
+        "CE5.3. Modelizar situaciones y resolver problemas de forma eficaz interpretando y modificando algoritmos."
+      ]
+    },
+    {
+      "descripcion": "OBX5. Reconocer y utilizar conexiones entre los diferentes elementos matemáticos interconectando conceptos y procedimientos para desarrollar una visión de las matemáticas como uno todo integrado.",
+      "criterios_evaluacion": [
+        "CE2.3. Reconocer y usar las relaciones entre los conocimientos y las experiencias matemáticas formando uno todo coherente.",
+        "CE2.4. Realizar conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias.",
+        "CE3.3. Reconocer y usar las relaciones entre los conocimientos y las experiencias matemáticas formando uno todo coherente.",
+        "CE3.4. Realizar conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias."
+      ]
+    },
+    {
+      "descripcion": "OBX6. Identificar las matemáticas implicadas en otras materias y en situaciones reales susceptibles de ser abordadas en términos matemáticos, interrelacionando conceptos y procedimientos para aplicarlos en situaciones diversas.",
+      "criterios_evaluacion": [
+        "CE1.4. Reconocer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir.",
+        "CE1.5. Identificar conexiones coherentes entre las matemáticas y otras materias, reconociendo la aportación de las matemáticas al progreso de la humanidad.",
+        "CE3.5. Reconocer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir.",
+        "CE3.6. Identificar conexiones coherentes entre las matemáticas y otras materias reconociendo la aportación de las matemáticas al progreso de la humanidad.",
+        "CE4.6. Reconocer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir.",
+        "CE5.4. Reconocer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas estableciendo y aplicando conexiones entre el mundo real y las matemáticas y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir.",
+        "CE5.5. Identificar conexiones coherentes entre las matemáticas y otras materias, reconociendo la aportación de las matemáticas al progreso de la humanidad.",
+        "CE6.1. Reconocer la aportación de las matemáticas al progreso de la humanidad y su contribución a la superación de los retos que demanda la sociedad actual."
+      ]
+    },
+    {
+      "descripcion": "OBX7. Representar, de forma individual y colectiva, conceptos, procedimientos, información y resultados matemáticos usando diferentes tecnologías, para visualizar ideas y estructurar procesos matemáticos.",
+      "criterios_evaluacion": [
+        "CE2.5. Representar conceptos, procedimientos y resultados matemáticos usando diferentes herramientas y valorando su utilidad para compartir información.",
+        "CE3.7. Representar conceptos, procedimientos y resultados matemáticos usando diferentes herramientas y valorando su utilidad para compartir información.",
+        "CE5.6. Representar conceptos, procedimientos y resultados matemáticos usando diferentes herramientas y valorando su utilidad para compartir información."
+      ]
+    },
+    {
+      "descripcion": "OBX8. Comunicar de forma individual y colectiva conceptos, procedimientos y argumentos matemáticos usando un lenguaje oral, escrito o gráfico y utilizando la terminología matemática apropiada, para dar significado y coherencia a las ideas matemáticas.",
+      "criterios_evaluacion": [
+        "CE4.7. Comunicar información utilizando el lenguaje matemático apropiado para describir, explicar y justificar razonamientos, procedimientos y conclusiones.",
+        "CE4.8. Reconocer y emplear con precisión y rigor el lenguaje matemático presente en la vida cotidiana.",
+        "CE5.7. Comunicar información utilizando el lenguaje matemático apropiado para describir, explicar y justificar razonamientos, procedimientos y conclusiones.",
+        "CE5.8. Reconocer y emplear con precisión y rigor el lenguaje matemático presente en la vida cotidiana."
+      ]
+    },
+    {
+      "descripcion": "OBX9. Desarrollar destrezas personales identificando y gestionando emociones, poniendo en práctica estrategias de aceptación del error como parte del proceso de aprendizaje y adaptándose ante situaciones de incertidumbre para mejorar la perseverancia en la consecución de objetivos y el gozo en el aprendizaje de las matemáticas.",
+      "criterios_evaluacion": [
+        "CE6.2. Gestionar las emociones propias y desarrollar el autoconcepto matemático como herramienta para generar expectativas positivas ante nuevos retos matemáticos.",
+        "CE6.3. Mostrar una actitud positiva y perseverante aceptando la crítica razonada al hacer frente a las diferentes situaciones de aprendizaje de las matemáticas."
+      ]
+    },
+    {
+      "descripcion": "OBX10. Desarrollar destrezas sociales reconociendo y respetando las emociones y las experiencias de los demás, participando activa y reflexivamente en proyectos en equipos heterogéneos con roles asignados para construir una identidad positiva como estudiante de matemáticas, fomentar el bienestar personal y grupal y crear relaciones saludables.",
+      "criterios_evaluacion": [
+        "CE6.4. Colaborar activamente en el trabajo en equipo respetando diferentes opiniones, comunicándose de manera efectiva, pensando de forma crítica y creativa y tomando decisiones y juicios informados.",
+        "CE6.5. Participar en el reparto de tareas que deban desarrollarse en equipo, acercando valor, favoreciendo la inclusión, la escucha activa, asumiendo el rol asignado y responsabilizándose de la propia contribución al equipo."
+      ]
+    }
+  ]
+}

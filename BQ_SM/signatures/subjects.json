@@ -1,0 +1,82 @@
+{
+    "config": {
+        "proyecto": "Matices",
+        "area": "Religión 5º Primaria",
+        "etapa": "Primaria",
+        "ciclo": "Primaria / Tercer ciclo",
+        "curso": "5º Primaria"
+    },    
+    
+    "subjects": {
+        "Aragon": {
+            "comunidad": "Aragon",        
+            "nombre": "Religión 5º Primaria Matices Aragón",
+            "codigo": "228065ARA"
+        },
+        "Asturias": {
+            "comunidad": "Asturias",        
+            "nombre": "Religión 5º Primaria Matices Asturias",
+            "codigo": "228065AST"
+        },
+        "Canarias": {
+            "comunidad": "Canarias",
+            "nombre": "Religión 5º Primaria Matices Canarias",
+            "codigo": "228065CAN"
+        },    
+        "Cantabria": {
+            "comunidad": "Cantabria",
+            "nombre": "Religión 5º Primaria Matices Cantabria",
+            "codigo": "228065CAB"
+        },
+        "Castilla-La Mancha": {
+            "comunidad": "Castilla-La Mancha",
+            "nombre": "Religión 5º Primaria Matices Castilla-La Mancha",
+            "codigo": "228065CLM"
+        },
+        "Castilla y Leon": {
+            "comunidad": "Castilla y Leon",
+            "nombre": "Religión 5º Primaria Matices Castilla y Leon",
+            "codigo": "228065CYL"
+        },
+        "Comunidad Valenciana": {
+            "comunidad": "Comunidad Valenciana",
+            "nombre": "Religión 5º Primaria Matices Comunidad Valenciana",
+            "codigo": "228065VAL"
+        },
+        "Comunidad de Madrid": {
+            "comunidad": "Comunidad de Madrid",
+            "nombre": "Religión 5º Primaria Matices Comunidad de Madrid",
+            "codigo": "228065MAD"
+        },
+        "Extremadura": {
+            "comunidad": "Extremadura",
+            "nombre": "Religión 5º Primaria Matices Extremadura",
+            "codigo": "228065EXT"
+        }, 
+        "Galicia": {
+            "comunidad": "Galicia",
+            "nombre": "Religión 5º Primaria Matices Galicia",
+            "codigo": "228065GAL"
+        },
+        "Region de Murcia": {
+            "comunidad": "Region de Murcia",
+            "nombre": "Religión 5º Primaria Matices Region de Murcia",
+            "codigo": "228065MUR"
+        },
+        "Navarra": {
+            "comunidad": "Navarra",
+            "nombre": "Religión 5º Primaria Matices Navarra",
+            "codigo": "228065NAV"
+        },
+        "Pais Vasco": {
+            "comunidad": "Pais Vasco",
+            "nombre": "Religión 5º Primaria Matices Pais Vasco",
+            "codigo": "228065PVA"
+        },  
+        "La Rioja": {
+            "comunidad": "La Rioja",
+            "nombre": "Religión 5º Primaria Matices La Rioja",
+            "codigo": "228065LRI"
+        } 
+    }                                                         
+}
